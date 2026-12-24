@@ -1,0 +1,20 @@
+抖音全能助手 CC / douyinspark
+Copyright 2024-2026 tiantong007
+
+本产品以 Apache License 2.0 授权发布，全文见同目录 LICENSE。
+
+第三方组件与归属
+================================================================================
+本项目部分进程内反射与宿主桥接代码改编自 doumcp：
+  项目：doumcp
+  仓库：https://github.com/yfishyon/doumcp
+  授权：Apache License 2.0（https://www.apache.org/licenses/LICENSE-2.0）
+上述代码已按本项目的包名、模块结构与功能需要修改，仍按 Apache-2.0 分发。
+
+本项目 v1.5.x 阶段的早期代码改编自 SparkFlame（星火燎原）：
+  仓库：https://github.com/WorldMargin/SparkFlame
+  授权：Apache License 2.0（https://www.apache.org/licenses/LICENSE-2.0）
+后续调度层与注入层已整体重写，其余文件亦按本项目需要修改。
+2026-12-08：涉及文件已全部独立重写，署名仅保留作来源声明。
+
+其余代码为本项目原创，除非该文件头另有说明。
